@@ -1,0 +1,301 @@
+id,title,genre,studio,release_year,episodes,rating
+1,Anime 1,Adventure,MAPPA,2023,24,6.9
+2,Anime 2,Comedy,Kyoto Animation,2003,50,6.3
+3,Anime 3,Romance,MAPPA,2000,12,6.8
+4,Anime 4,Action,Wit Studio,2006,50,7.6
+5,Anime 5,Thriller,Wit Studio,2008,12,8.9
+6,Anime 6,Comedy,Kyoto Animation,2013,24,7.1
+7,Anime 7,Drama,Madhouse,2003,12,7.4
+8,Anime 8,Sci-Fi,Madhouse,2019,24,9.1
+9,Anime 9,Thriller,Wit Studio,2003,26,6.3
+10,Anime 10,Fantasy,Kyoto Animation,2019,24,8.2
+11,Anime 11,Adventure,MAPPA,2021,13,8.9
+12,Anime 12,Adventure,Bones,2003,26,7.1
+13,Anime 13,Sci-Fi,Bones,2011,24,6.8
+14,Anime 14,Fantasy,Kyoto Animation,2021,12,8.3
+15,Anime 15,Comedy,Wit Studio,2023,13,6.6
+16,Anime 16,Romance,Madhouse,2020,50,6.8
+17,Anime 17,Sci-Fi,MAPPA,2007,12,9.1
+18,Anime 18,Romance,Madhouse,2002,13,9.5
+19,Anime 19,Sci-Fi,Bones,2020,26,7.5
+20,Anime 20,Thriller,Bones,2008,13,6.9
+21,Anime 21,Fantasy,Kyoto Animation,2018,26,9.4
+22,Anime 22,Romance,Madhouse,2007,13,7.9
+23,Anime 23,Adventure,MAPPA,2003,13,8.4
+24,Anime 24,Romance,Wit Studio,2002,26,7.5
+25,Anime 25,Thriller,Wit Studio,2008,50,9.3
+26,Anime 26,Action,Kyoto Animation,2023,12,8.6
+27,Anime 27,Fantasy,Kyoto Animation,2010,12,7.1
+28,Anime 28,Comedy,Ufotable,2000,24,9.7
+29,Anime 29,Comedy,Wit Studio,2003,24,9.2
+30,Anime 30,Drama,Bones,2011,13,8.0
+31,Anime 31,Action,Wit Studio,2010,26,6.1
+32,Anime 32,Sci-Fi,Madhouse,2007,12,6.9
+33,Anime 33,Adventure,MAPPA,2023,26,9.1
+34,Anime 34,Comedy,Bones,2021,26,9.6
+35,Anime 35,Comedy,Madhouse,2016,50,7.6
+36,Anime 36,Drama,Wit Studio,2024,13,8.7
+37,Anime 37,Romance,Kyoto Animation,2020,24,7.7
+38,Anime 38,Thriller,MAPPA,2007,13,6.2
+39,Anime 39,Action,Wit Studio,2017,13,8.2
+40,Anime 40,Action,MAPPA,2022,12,6.9
+41,Anime 41,Action,Madhouse,2002,50,6.9
+42,Anime 42,Thriller,Bones,2017,13,8.7
+43,Anime 43,Thriller,Bones,2015,26,6.7
+44,Anime 44,Adventure,Kyoto Animation,2013,24,7.6
+45,Anime 45,Thriller,Kyoto Animation,2001,12,6.2
+46,Anime 46,Sci-Fi,MAPPA,2007,13,6.7
+47,Anime 47,Thriller,Bones,2013,13,7.1
+48,Anime 48,Drama,MAPPA,2014,50,6.4
+49,Anime 49,Action,MAPPA,2024,13,6.6
+50,Anime 50,Thriller,Ufotable,2006,26,9.4
+51,Anime 51,Comedy,Ufotable,2000,26,7.0
+52,Anime 52,Thriller,Madhouse,2013,50,8.5
+53,Anime 53,Thriller,Bones,2006,24,6.8
+54,Anime 54,Action,Wit Studio,2023,50,6.2
+55,Anime 55,Sci-Fi,MAPPA,2001,50,7.8
+56,Anime 56,Comedy,MAPPA,2016,12,9.2
+57,Anime 57,Adventure,Wit Studio,2002,13,7.5
+58,Anime 58,Drama,Wit Studio,2019,12,8.4
+59,Anime 59,Romance,Kyoto Animation,2018,50,8.0
+60,Anime 60,Fantasy,Bones,2021,24,6.9
+61,Anime 61,Romance,Bones,2021,24,7.7
+62,Anime 62,Adventure,MAPPA,2014,50,9.8
+63,Anime 63,Adventure,MAPPA,2017,13,7.9
+64,Anime 64,Comedy,Madhouse,2002,13,7.4
+65,Anime 65,Comedy,Ufotable,2017,24,8.3
+66,Anime 66,Action,Kyoto Animation,2017,24,9.5
+67,Anime 67,Adventure,Bones,2008,12,9.4
+68,Anime 68,Comedy,Madhouse,2009,50,6.8
+69,Anime 69,Sci-Fi,Bones,2021,24,7.9
+70,Anime 70,Fantasy,MAPPA,2002,26,9.2
+71,Anime 71,Action,MAPPA,2010,13,8.4
+72,Anime 72,Fantasy,Bones,2023,26,8.1
+73,Anime 73,Romance,Wit Studio,2000,12,6.3
+74,Anime 74,Comedy,Wit Studio,2001,24,8.2
+75,Anime 75,Comedy,Ufotable,2004,12,7.2
+76,Anime 76,Action,Madhouse,2006,13,8.5
+77,Anime 77,Sci-Fi,Wit Studio,2013,50,8.8
+78,Anime 78,Drama,Bones,2005,26,6.1
+79,Anime 79,Sci-Fi,Ufotable,2021,13,7.0
+80,Anime 80,Adventure,Ufotable,2001,26,6.8
+81,Anime 81,Thriller,Madhouse,2009,13,6.8
+82,Anime 82,Drama,Ufotable,2010,24,9.3
+83,Anime 83,Fantasy,Madhouse,2020,50,7.5
+84,Anime 84,Sci-Fi,MAPPA,2003,24,6.7
+85,Anime 85,Fantasy,MAPPA,2003,50,7.7
+86,Anime 86,Sci-Fi,Ufotable,2019,50,6.4
+87,Anime 87,Drama,Madhouse,2001,26,6.0
+88,Anime 88,Drama,Madhouse,2013,12,9.6
+89,Anime 89,Sci-Fi,Wit Studio,2010,12,8.7
+90,Anime 90,Fantasy,Wit Studio,2009,26,7.2
+91,Anime 91,Fantasy,Wit Studio,2004,13,7.6
+92,Anime 92,Romance,Kyoto Animation,2023,13,8.3
+93,Anime 93,Fantasy,Ufotable,2017,12,7.2
+94,Anime 94,Drama,Ufotable,2018,50,8.5
+95,Anime 95,Thriller,Ufotable,2014,13,7.9
+96,Anime 96,Comedy,Kyoto Animation,2002,24,8.0
+97,Anime 97,Sci-Fi,MAPPA,2024,13,8.6
+98,Anime 98,Drama,Bones,2004,12,6.2
+99,Anime 99,Thriller,Wit Studio,2024,12,7.7
+100,Anime 100,Drama,Kyoto Animation,2022,26,7.9
+101,Anime 101,Drama,Bones,2020,12,9.4
+102,Anime 102,Adventure,Ufotable,2007,13,9.1
+103,Anime 103,Thriller,MAPPA,2017,13,9.5
+104,Anime 104,Adventure,Ufotable,2004,26,8.5
+105,Anime 105,Sci-Fi,Ufotable,2019,50,7.6
+106,Anime 106,Thriller,Bones,2023,26,7.7
+107,Anime 107,Drama,Kyoto Animation,2008,50,7.8
+108,Anime 108,Drama,Madhouse,2014,12,8.7
+109,Anime 109,Drama,Madhouse,2010,24,9.4
+110,Anime 110,Adventure,Bones,2004,13,7.5
+111,Anime 111,Comedy,Kyoto Animation,2006,12,7.6
+112,Anime 112,Sci-Fi,Wit Studio,2014,26,6.2
+113,Anime 113,Romance,Ufotable,2024,50,9.6
+114,Anime 114,Action,Wit Studio,2012,26,6.0
+115,Anime 115,Sci-Fi,Madhouse,2024,26,9.2
+116,Anime 116,Romance,Wit Studio,2023,50,9.0
+117,Anime 117,Drama,Ufotable,2007,24,7.7
+118,Anime 118,Action,Ufotable,2010,26,8.8
+119,Anime 119,Thriller,Bones,2019,50,6.1
+120,Anime 120,Romance,Wit Studio,2018,12,6.3
+121,Anime 121,Romance,Bones,2014,13,6.2
+122,Anime 122,Romance,Madhouse,2006,26,7.2
+123,Anime 123,Romance,Madhouse,2024,26,7.0
+124,Anime 124,Adventure,Ufotable,2000,50,6.2
+125,Anime 125,Sci-Fi,Bones,2020,12,9.0
+126,Anime 126,Action,MAPPA,2007,13,9.2
+127,Anime 127,Comedy,Bones,2004,26,8.5
+128,Anime 128,Drama,Ufotable,2022,24,8.9
+129,Anime 129,Comedy,Wit Studio,2019,12,9.0
+130,Anime 130,Comedy,Madhouse,2003,50,6.1
+131,Anime 131,Fantasy,Wit Studio,2021,26,7.5
+132,Anime 132,Drama,MAPPA,2018,13,6.4
+133,Anime 133,Fantasy,Kyoto Animation,2019,12,9.0
+134,Anime 134,Action,Madhouse,2017,26,8.5
+135,Anime 135,Adventure,Wit Studio,2020,24,6.0
+136,Anime 136,Romance,Ufotable,2003,26,9.7
+137,Anime 137,Thriller,Kyoto Animation,2004,26,6.7
+138,Anime 138,Fantasy,Wit Studio,2017,26,7.8
+139,Anime 139,Fantasy,Madhouse,2007,12,7.1
+140,Anime 140,Thriller,Bones,2024,26,8.2
+141,Anime 141,Romance,Madhouse,2000,26,9.2
+142,Anime 142,Comedy,Ufotable,2006,24,9.0
+143,Anime 143,Sci-Fi,Madhouse,2019,24,8.1
+144,Anime 144,Drama,MAPPA,2007,26,7.9
+145,Anime 145,Drama,Kyoto Animation,2015,26,7.7
+146,Anime 146,Action,MAPPA,2009,13,7.5
+147,Anime 147,Drama,Madhouse,2021,50,7.4
+148,Anime 148,Sci-Fi,Ufotable,2023,50,7.3
+149,Anime 149,Thriller,Madhouse,2009,24,6.9
+150,Anime 150,Drama,Madhouse,2003,50,9.6
+151,Anime 151,Comedy,Bones,2006,26,7.1
+152,Anime 152,Fantasy,MAPPA,2006,24,6.9
+153,Anime 153,Comedy,Madhouse,2000,50,6.5
+154,Anime 154,Action,MAPPA,2017,24,8.7
+155,Anime 155,Comedy,Kyoto Animation,2024,26,6.4
+156,Anime 156,Action,Wit Studio,2009,26,7.8
+157,Anime 157,Sci-Fi,Bones,2001,24,9.6
+158,Anime 158,Thriller,MAPPA,2002,26,7.9
+159,Anime 159,Action,Bones,2004,50,9.6
+160,Anime 160,Adventure,Bones,2003,50,8.9
+161,Anime 161,Drama,Wit Studio,2012,26,9.5
+162,Anime 162,Fantasy,Wit Studio,2013,24,8.2
+163,Anime 163,Action,Wit Studio,2023,12,9.6
+164,Anime 164,Drama,Kyoto Animation,2006,24,8.5
+165,Anime 165,Comedy,Bones,2005,50,6.3
+166,Anime 166,Action,Ufotable,2014,50,7.8
+167,Anime 167,Action,Bones,2009,24,8.7
+168,Anime 168,Thriller,MAPPA,2021,13,9.5
+169,Anime 169,Drama,Ufotable,2003,50,6.9
+170,Anime 170,Comedy,Madhouse,2004,12,6.2
+171,Anime 171,Fantasy,Wit Studio,2023,50,9.5
+172,Anime 172,Thriller,MAPPA,2014,24,8.7
+173,Anime 173,Fantasy,Wit Studio,2017,26,7.7
+174,Anime 174,Action,Ufotable,2023,24,8.3
+175,Anime 175,Action,MAPPA,2007,50,8.2
+176,Anime 176,Action,Kyoto Animation,2008,50,6.2
+177,Anime 177,Comedy,Ufotable,2016,26,9.5
+178,Anime 178,Comedy,Wit Studio,2013,26,9.7
+179,Anime 179,Thriller,Madhouse,2013,24,7.2
+180,Anime 180,Adventure,Bones,2010,26,8.6
+181,Anime 181,Fantasy,Kyoto Animation,2012,50,6.1
+182,Anime 182,Adventure,Madhouse,2008,24,6.4
+183,Anime 183,Romance,Wit Studio,2000,50,7.8
+184,Anime 184,Action,Bones,2016,24,8.4
+185,Anime 185,Thriller,Kyoto Animation,2014,12,6.8
+186,Anime 186,Comedy,Madhouse,2014,26,6.5
+187,Anime 187,Drama,Kyoto Animation,2005,24,8.1
+188,Anime 188,Romance,MAPPA,2007,12,7.8
+189,Anime 189,Adventure,Kyoto Animation,2004,26,9.5
+190,Anime 190,Fantasy,Wit Studio,2022,24,7.6
+191,Anime 191,Thriller,Ufotable,2007,26,8.1
+192,Anime 192,Romance,Bones,2019,50,8.8
+193,Anime 193,Comedy,MAPPA,2008,26,7.3
+194,Anime 194,Fantasy,MAPPA,2009,24,9.2
+195,Anime 195,Thriller,Bones,2014,50,7.8
+196,Anime 196,Sci-Fi,Wit Studio,2024,50,7.4
+197,Anime 197,Sci-Fi,Bones,2022,13,8.2
+198,Anime 198,Drama,Ufotable,2001,24,8.8
+199,Anime 199,Romance,Ufotable,2021,13,7.9
+200,Anime 200,Action,Bones,2016,50,7.3
+201,Anime 201,Adventure,Ufotable,2003,50,9.5
+202,Anime 202,Action,Kyoto Animation,2004,26,9.3
+203,Anime 203,Comedy,MAPPA,2015,24,7.3
+204,Anime 204,Romance,Kyoto Animation,2002,24,9.2
+205,Anime 205,Romance,Madhouse,2020,26,9.3
+206,Anime 206,Action,Wit Studio,2002,13,8.4
+207,Anime 207,Fantasy,Bones,2023,12,7.6
+208,Anime 208,Adventure,Kyoto Animation,2022,12,7.7
+209,Anime 209,Fantasy,MAPPA,2001,24,9.0
+210,Anime 210,Fantasy,Madhouse,2011,26,6.6
+211,Anime 211,Romance,Wit Studio,2021,13,6.6
+212,Anime 212,Adventure,Wit Studio,2012,50,8.6
+213,Anime 213,Thriller,Wit Studio,2004,13,7.8
+214,Anime 214,Fantasy,Ufotable,2008,12,9.4
+215,Anime 215,Thriller,Madhouse,2021,50,6.6
+216,Anime 216,Thriller,Madhouse,2018,24,8.4
+217,Anime 217,Romance,Kyoto Animation,2008,26,9.2
+218,Anime 218,Drama,Ufotable,2015,12,6.9
+219,Anime 219,Sci-Fi,Wit Studio,2009,24,6.1
+220,Anime 220,Romance,Madhouse,2000,50,9.3
+221,Anime 221,Action,Wit Studio,2023,26,9.2
+222,Anime 222,Fantasy,Bones,2019,24,6.8
+223,Anime 223,Drama,Wit Studio,2008,13,8.4
+224,Anime 224,Action,Madhouse,2014,12,8.2
+225,Anime 225,Comedy,MAPPA,2009,24,8.8
+226,Anime 226,Comedy,Bones,2004,50,9.3
+227,Anime 227,Sci-Fi,Wit Studio,2016,24,9.2
+228,Anime 228,Fantasy,Ufotable,2009,24,9.1
+229,Anime 229,Thriller,MAPPA,2004,13,9.3
+230,Anime 230,Romance,Wit Studio,2011,12,9.0
+231,Anime 231,Action,Madhouse,2017,12,7.7
+232,Anime 232,Fantasy,Wit Studio,2012,24,6.4
+233,Anime 233,Drama,Ufotable,2000,50,9.4
+234,Anime 234,Sci-Fi,Wit Studio,2007,12,8.4
+235,Anime 235,Thriller,Kyoto Animation,2009,26,6.4
+236,Anime 236,Action,MAPPA,2009,26,6.4
+237,Anime 237,Drama,Wit Studio,2004,26,7.7
+238,Anime 238,Romance,Wit Studio,2023,13,9.4
+239,Anime 239,Adventure,Ufotable,2019,26,9.6
+240,Anime 240,Fantasy,MAPPA,2022,24,6.8
+241,Anime 241,Thriller,Bones,2011,12,9.7
+242,Anime 242,Sci-Fi,Wit Studio,2020,24,6.2
+243,Anime 243,Fantasy,Bones,2003,26,6.3
+244,Anime 244,Drama,Kyoto Animation,2020,50,9.7
+245,Anime 245,Action,Madhouse,2007,13,9.0
+246,Anime 246,Drama,MAPPA,2024,50,6.8
+247,Anime 247,Drama,Bones,2010,13,9.0
+248,Anime 248,Action,Madhouse,2004,13,8.1
+249,Anime 249,Comedy,MAPPA,2021,12,6.5
+250,Anime 250,Sci-Fi,Bones,2018,24,6.1
+251,Anime 251,Fantasy,MAPPA,2004,26,8.0
+252,Anime 252,Adventure,Ufotable,2014,24,8.0
+253,Anime 253,Adventure,Ufotable,2016,13,9.6
+254,Anime 254,Action,Kyoto Animation,2021,50,7.1
+255,Anime 255,Action,MAPPA,2015,26,7.6
+256,Anime 256,Adventure,Ufotable,2022,26,6.3
+257,Anime 257,Adventure,Madhouse,2019,13,6.2
+258,Anime 258,Fantasy,Wit Studio,2020,50,8.1
+259,Anime 259,Sci-Fi,Ufotable,2019,50,7.1
+260,Anime 260,Romance,MAPPA,2022,12,9.2
+261,Anime 261,Drama,Ufotable,2014,13,7.6
+262,Anime 262,Thriller,Ufotable,2013,12,7.2
+263,Anime 263,Sci-Fi,Kyoto Animation,2008,24,9.6
+264,Anime 264,Thriller,MAPPA,2002,12,6.4
+265,Anime 265,Adventure,Kyoto Animation,2023,24,9.1
+266,Anime 266,Action,Wit Studio,2017,50,7.3
+267,Anime 267,Adventure,Ufotable,2011,26,9.3
+268,Anime 268,Action,Madhouse,2019,24,7.3
+269,Anime 269,Drama,Bones,2021,26,6.9
+270,Anime 270,Adventure,Madhouse,2017,24,6.4
+271,Anime 271,Fantasy,Wit Studio,2007,26,9.2
+272,Anime 272,Action,Wit Studio,2021,24,6.1
+273,Anime 273,Fantasy,Kyoto Animation,2024,24,9.5
+274,Anime 274,Sci-Fi,MAPPA,2005,13,8.2
+275,Anime 275,Romance,MAPPA,2004,12,6.3
+276,Anime 276,Drama,Ufotable,2013,26,7.3
+277,Anime 277,Sci-Fi,Madhouse,2023,24,9.0
+278,Anime 278,Adventure,MAPPA,2004,13,8.9
+279,Anime 279,Action,Kyoto Animation,2002,24,7.7
+280,Anime 280,Romance,Ufotable,2019,26,7.6
+281,Anime 281,Drama,Wit Studio,2003,24,7.6
+282,Anime 282,Fantasy,Kyoto Animation,2021,50,7.8
+283,Anime 283,Fantasy,MAPPA,2007,26,9.7
+284,Anime 284,Action,MAPPA,2006,24,9.6
+285,Anime 285,Comedy,Madhouse,2009,24,6.5
+286,Anime 286,Thriller,Kyoto Animation,2013,13,6.5
+287,Anime 287,Drama,Wit Studio,2017,24,6.3
+288,Anime 288,Action,Ufotable,2000,26,9.5
+289,Anime 289,Sci-Fi,Wit Studio,2013,50,7.5
+290,Anime 290,Romance,Madhouse,2003,26,6.1
+291,Anime 291,Sci-Fi,Bones,2019,26,9.2
+292,Anime 292,Sci-Fi,MAPPA,2013,12,6.9
+293,Anime 293,Romance,Wit Studio,2002,26,9.3
+294,Anime 294,Sci-Fi,Bones,2010,13,6.3
+295,Anime 295,Adventure,Wit Studio,2016,13,9.4
+296,Anime 296,Sci-Fi,Madhouse,2023,13,6.9
+297,Anime 297,Comedy,Madhouse,2006,13,8.3
+298,Anime 298,Adventure,Bones,2024,26,7.8
+299,Anime 299,Thriller,Kyoto Animation,2018,50,7.2
+300,Anime 300,Sci-Fi,Bones,2014,12,7.8
