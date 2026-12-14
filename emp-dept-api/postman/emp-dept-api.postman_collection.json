@@ -119,6 +119,63 @@
       "response": []
     },
     {
+      "name": "Create Dept(Bulk)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "if (pm.response.code === 201) {",
+              "    pm.collectionVariables.set(\"dept_id_\" + pm.info.iteration, pm.response.json().dept_id);",
+              "}"
+            ]
+          }
+        },
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const depts = [",
+              "  [\"Engineering\", \"Hyderabad\"],",
+              "  [\"Human Resources\", \"Mumbai\"],",
+              "  [\"Finance\", \"Bengaluru\"],",
+              "  [\"Marketing\", \"Chennai\"],",
+              "  [\"Sales\", \"Pune\"],",
+              "];",
+              "const i = pm.info.iteration;",
+              "pm.variables.set(\"dept_name\", depts[i][0]);",
+              "pm.variables.set(\"location\", depts[i][1]);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"dept_name\": \"{{dept_name}}\", \"location\": \"{{location}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/dept",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "dept"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
       "name": "Create Emp",
       "request": {
         "method": "POST",
@@ -126,6 +183,53 @@
         "body": {
           "mode": "raw",
           "raw": "{\r\n  \"name\": \"Ravi Kumar\",\r\n  \"email\": \"ravi@test.com\",\r\n  \"salary\": 50000,\r\n  \"dept_id\": \"{{dept_id}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/emp",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "emp"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Emp(Bulk)",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const first = [\"Aarav\", \"Vivaan\", \"Ananya\", \"Diya\", \"Rohan\", \"Priya\", \"Karthik\"];",
+              "const last = [\"Sharma\", \"Reddy\", \"Rao\", \"Patel\", \"Nair\"];",
+              "",
+              "const i = pm.info.iteration;",
+              "const f = first[i % 7];",
+              "const l = last[Math.floor(i / 7)];",
+              "",
+              "pm.variables.set(\"emp_name\", f + \" \" + l);",
+              "pm.variables.set(\"emp_email\", f.toLowerCase() + \".\" + l.toLowerCase() + \"@company.com\");",
+              "pm.variables.set(\"emp_salary\", 30000 + i * 1500);",
+              "pm.variables.set(\"emp_dept_id\", pm.collectionVariables.get(\"dept_id_\" + (i % 5)));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"{{emp_name}}\",\r\n  \"email\": \"{{emp_email}}\",\r\n  \"salary\": {{emp_salary}},\r\n  \"dept_id\": \"{{emp_dept_id}}\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -203,13 +307,19 @@
           }
         },
         "url": {
-          "raw": "{{base_url}}/emp/a64a3a07-3a15-46c0-9496-120aabe468ef",
+          "raw": "{{base_url}}/emp/:empid",
           "host": [
             "{{base_url}}"
           ],
           "path": [
             "emp",
-            "a64a3a07-3a15-46c0-9496-120aabe468ef"
+            ":empid"
+          ],
+          "variable": [
+            {
+              "key": "empid",
+              "value": "a64a3a07-3a15-46c0-9496-120aabe468ef"
+            }
           ]
         }
       },
@@ -260,10 +370,30 @@
     },
     {
       "key": "token",
-      "value": ""
+      "secret": true
     },
     {
       "key": "dept_id",
+      "value": ""
+    },
+    {
+      "key": "dept_id_0",
+      "value": ""
+    },
+    {
+      "key": "dept_id_1",
+      "value": ""
+    },
+    {
+      "key": "dept_id_2",
+      "value": ""
+    },
+    {
+      "key": "dept_id_3",
+      "value": ""
+    },
+    {
+      "key": "dept_id_4",
       "value": ""
     }
   ]
