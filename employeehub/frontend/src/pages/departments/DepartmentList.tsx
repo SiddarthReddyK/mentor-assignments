@@ -15,11 +15,13 @@ import {
   TableRow,
 } from "@/components/ui/table"
 import { useDeleteDepartment, useDepartments } from "@/hooks/useDepartments"
+import { usePermissions } from "@/hooks/usePermissions"
 import { getErrorMessage } from "@/services/api"
 import type { Department } from "@/types/department.types"
 
 export default function DepartmentList() {
   const navigate = useNavigate()
+  const { canManageDepartments } = usePermissions()
   const { data, isLoading, isError, error, refetch } = useDepartments()
   const deleteMutation = useDeleteDepartment()
   const [target, setTarget] = useState<Department | null>(null)
@@ -41,9 +43,11 @@ export default function DepartmentList() {
   return (
     <div>
       <PageHeader title="Departments" description="Manage departments">
-        <Button onClick={() => navigate("/departments/create")}>
-          <Plus className="mr-2 h-4 w-4" /> Add department
-        </Button>
+        {canManageDepartments && (
+          <Button onClick={() => navigate("/departments/create")}>
+            <Plus className="mr-2 h-4 w-4" /> Add department
+          </Button>
+        )}
       </PageHeader>
 
       {isError ? (
@@ -65,14 +69,14 @@ export default function DepartmentList() {
                 <TableHead>Name</TableHead>
                 <TableHead>Description</TableHead>
                 <TableHead>Employees</TableHead>
-                <TableHead className="text-right">Actions</TableHead>
+                {canManageDepartments && <TableHead className="text-right">Actions</TableHead>}
               </TableRow>
             </TableHeader>
             <TableBody>
               {isLoading
                 ? Array.from({ length: 4 }).map((_, i) => (
                     <TableRow key={i}>
-                      {Array.from({ length: 4 }).map((_, j) => (
+                      {Array.from({ length: canManageDepartments ? 4 : 3 }).map((_, j) => (
                         <TableCell key={j}>
                           <Skeleton className="h-4 w-full" />
                         </TableCell>
@@ -84,20 +88,22 @@ export default function DepartmentList() {
                       <TableCell className="font-medium">{dept.name}</TableCell>
                       <TableCell>{dept.description}</TableCell>
                       <TableCell>{dept.employeeCount}</TableCell>
-                      <TableCell>
-                        <div className="flex justify-end gap-1">
-                          <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={() => navigate(`/departments/${dept.id}/edit`)}
-                          >
-                            <Pencil className="h-4 w-4" />
-                          </Button>
-                          <Button variant="ghost" size="icon" onClick={() => setTarget(dept)}>
-                            <Trash2 className="h-4 w-4 text-destructive" />
-                          </Button>
-                        </div>
-                      </TableCell>
+                      {canManageDepartments && (
+                        <TableCell>
+                          <div className="flex justify-end gap-1">
+                            <Button
+                              variant="ghost"
+                              size="icon"
+                              onClick={() => navigate(`/departments/${dept.id}/edit`)}
+                            >
+                              <Pencil className="h-4 w-4" />
+                            </Button>
+                            <Button variant="ghost" size="icon" onClick={() => setTarget(dept)}>
+                              <Trash2 className="h-4 w-4 text-destructive" />
+                            </Button>
+                          </div>
+                        </TableCell>
+                      )}
                     </TableRow>
                   ))}
             </TableBody>

@@ -72,6 +72,24 @@ The list returns `{ data: Employee[], total, page, limit }`.
 `/dashboard`, `/employees`, `/employees/create`, `/employees/:id`, `/employees/:id/edit`,
 `/departments`, `/departments/create`, `/departments/:id/edit`
 
-## Not done yet
+## Login and roles
 
-Login / protected routes and the advanced challenges (optimistic updates, token refresh, FormData upload).
+Add `JWT_SECRET` to `backend/.env`. Generate one with:
+
+    python -c "import secrets; print(secrets.token_hex(32))"
+
+Create the first admin (inside `backend`):
+
+    python create_admin.py
+
+The admin creates other users with `POST /api/auth/users` in `/docs`.
+
+| Role     | Access                     |
+| -------- | -------------------------- |
+| admin    | everything                 |
+| hr       | view all, manage employees |
+| employee | view only                  |
+
+## Known limitation
+
+The `employee` role can still see salaries on the details page.

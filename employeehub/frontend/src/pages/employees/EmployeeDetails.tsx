@@ -6,11 +6,13 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Skeleton } from "@/components/ui/skeleton"
 import { useEmployee } from "@/hooks/useEmployees"
+import { usePermissions } from "@/hooks/usePermissions"
 import { getErrorMessage } from "@/services/api"
 
 export default function EmployeeDetails() {
   const { id } = useParams()
   const navigate = useNavigate()
+  const { canManageEmployees } = usePermissions()
   const { data: employee, isLoading, isError, error } = useEmployee(id)
 
   const rows: [string, string][] = employee
@@ -31,7 +33,7 @@ export default function EmployeeDetails() {
         <Button variant="outline" onClick={() => navigate("/employees")}>
           <ArrowLeft className="mr-2 h-4 w-4" /> Back
         </Button>
-        {employee && (
+        {employee && canManageEmployees && (
           <Button onClick={() => navigate(`/employees/${employee.id}/edit`)}>
             <Pencil className="mr-2 h-4 w-4" /> Edit
           </Button>

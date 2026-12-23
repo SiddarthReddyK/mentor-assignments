@@ -5,8 +5,9 @@ from pymysql.err import IntegrityError
 
 from app.database import get_db
 from app.schemas import DepartmentIn, DepartmentOut
+from app.dependencies import get_current_user, require_roles
 
-router = APIRouter(prefix="/api/departments", tags=["Departments"])
+router = APIRouter(prefix="/api/departments", tags=["Departments"], dependencies=[Depends(get_current_user)])
 
 SELECT_DEPARTMENT = """
     SELECT d.id, d.name, d.description, COUNT(e.id) AS employee_count
@@ -44,7 +45,7 @@ def get_department(department_id: str, db=Depends(get_db)):
     return get_department_or_404(db, department_id)
 
 
-@router.post("", response_model=DepartmentOut, status_code=201)
+@router.post("", response_model=DepartmentOut, status_code=201, dependencies=[Depends(require_roles("admin"))])
 def create_department(data: DepartmentIn, db=Depends(get_db)):
     department_id = str(uuid.uuid4())
     try:
@@ -60,7 +61,7 @@ def create_department(data: DepartmentIn, db=Depends(get_db)):
     return get_department_or_404(db, department_id)
 
 
-@router.put("/{department_id}", response_model=DepartmentOut)
+@router.put("/{department_id}", response_model=DepartmentOut, dependencies=[Depends(require_roles("admin"))])
 def update_department(department_id: str, data: DepartmentIn, db=Depends(get_db)):
     get_department_or_404(db, department_id)
     try:
@@ -76,7 +77,7 @@ def update_department(department_id: str, data: DepartmentIn, db=Depends(get_db)
     return get_department_or_404(db, department_id)
 
 
-@router.delete("/{department_id}", status_code=204)
+@router.delete("/{department_id}", status_code=204, dependencies=[Depends(require_roles("admin"))])
 def delete_department(department_id: str, db=Depends(get_db)):
     department = get_department_or_404(db, department_id)
     if department["employee_count"] > 0:

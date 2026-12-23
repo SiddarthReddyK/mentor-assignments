@@ -56,3 +56,24 @@ class EmployeePage(CamelModel):
     total: int
     page: int
     limit: int
+
+# ---------- Auth ----------
+class LoginIn(CamelModel):
+    email: EmailStr
+    password: str
+
+class UserOut(CamelModel):
+    id: str
+    name: str
+    email: str
+    role: Literal["admin", "hr", "employee"]
+
+class TokenOut(CamelModel):
+    access_token: str
+    user: UserOut
+
+class UserIn(CamelModel):
+    name: str = Field(min_length=1, max_length=100)
+    email: EmailStr
+    password: str = Field(min_length=8)
+    role: Literal["admin", "hr", "employee"] = "employee"

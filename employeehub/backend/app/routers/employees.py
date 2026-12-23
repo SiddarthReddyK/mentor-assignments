@@ -6,8 +6,9 @@ from pymysql.err import IntegrityError
 
 from app.database import get_db
 from app.schemas import EmployeeIn, EmployeeOut, EmployeePage
+from app.dependencies import get_current_user, require_roles
 
-router = APIRouter(prefix="/api/employees", tags=["Employees"])
+router = APIRouter(prefix="/api/employees", tags=["Employees"], dependencies=[Depends(get_current_user)])
 
 SELECT_EMPLOYEE = """
     SELECT e.id, e.first_name, e.last_name, e.email, e.phone, e.department_id,
@@ -114,7 +115,7 @@ def get_employee(employee_id: str, db=Depends(get_db)):
     return get_employee_or_404(db, employee_id)
 
 
-@router.post("", response_model=EmployeeOut, status_code=201)
+@router.post("", response_model=EmployeeOut, status_code=201, dependencies=[Depends(require_roles("admin", "hr"))])
 def create_employee(data: EmployeeIn, db=Depends(get_db)):
     check_department(db, data.department_id)
     employee_id = str(uuid.uuid4())
@@ -134,7 +135,7 @@ def create_employee(data: EmployeeIn, db=Depends(get_db)):
     return get_employee_or_404(db, employee_id)
 
 
-@router.put("/{employee_id}", response_model=EmployeeOut)
+@router.put("/{employee_id}", response_model=EmployeeOut, dependencies=[Depends(require_roles("admin", "hr"))])
 def update_employee(employee_id: str, data: EmployeeIn, db=Depends(get_db)):
     get_employee_or_404(db, employee_id)
     check_department(db, data.department_id)
@@ -155,7 +156,7 @@ def update_employee(employee_id: str, data: EmployeeIn, db=Depends(get_db)):
     return get_employee_or_404(db, employee_id)
 
 
-@router.delete("/{employee_id}", status_code=204)
+@router.delete("/{employee_id}", status_code=204, dependencies=[Depends(require_roles("admin", "hr"))])
 def delete_employee(employee_id: str, db=Depends(get_db)):
     get_employee_or_404(db, employee_id)
     with db.cursor() as cursor:

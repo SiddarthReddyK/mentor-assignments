@@ -2,7 +2,7 @@ from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.database import get_db
-from app.routers import departments, employees
+from app.routers import auth, departments, employees
 
 app = FastAPI(title="EmployeeHub API")
 
@@ -13,8 +13,10 @@ app.add_middleware(
     allow_headers=["Content-Type", "Authorization"],
 )
 
+app.include_router(auth.router)
 app.include_router(departments.router)
 app.include_router(employees.router)
+
 
 
 @app.get("/api/health")
