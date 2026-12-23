@@ -1,77 +1,54 @@
-# EmployeeHub – Employee Management Portal
+# EmployeeHub - Employee Management Portal
 
-Frontend for an employee management system (employees, departments, dashboard).
-Built as a mentor task to practise real-world React.
+Full-stack app to manage employees and departments.
 
 ## Tech stack
 
-- React + TypeScript, Vite
-- Tailwind CSS + shadcn/ui, Lucide icons
-- Axios (API), TanStack Query (server state)
-- Zustand (client state), React Router
-- React Hook Form + Zod (forms and validation)
+- Frontend: React, TypeScript, Vite, Tailwind, shadcn/ui, Axios, TanStack Query, Zustand, React Router, React Hook Form, Zod
+- Backend: FastAPI, MySQL (pymysql), Pydantic
 
 ## Features
 
-- Dashboard: totals, recent employees, employees per department
-- Employees: list with search, filters, sorting, server-side pagination, skeletons, empty and error states
-- Create, edit, view and delete employees (confirmation modal)
-- Departments: full CRUD with employee counts
-- Responsive layout with sidebar, dark mode
+- Dashboard with employee and department stats
+- Employee CRUD with search, filters, sorting and server-side pagination
+- Department CRUD with employee counts
+- Validation and error messages, responsive UI, dark mode
 
 ## Setup
 
-1. `npm install`
-2. Copy `.env.example` to `.env`
-3. `npm run dev` and open http://localhost:5173
+### Database
 
-## Environment variables
+Run `backend/schema.sql` in MySQL.
 
-| Variable      | Meaning                                                           |
-| ------------- | ----------------------------------------------------------------- |
-| VITE_API_URL  | Backend base URL (default `http://localhost:8000/api`)            |
-| VITE_USE_MOCK | `true` uses an in-browser fake backend, `false` uses the real API |
+### Backend
 
-## Project structure
+    cd backend
+    python -m venv venv
+    venv\Scripts\activate
+    pip install -r requirements.txt
+    # copy .env.example to .env and set your MySQL password
+    uvicorn app.main:app --reload --port 8000
 
-- `components/` layout, common and shadcn UI components
-- `pages/` dashboard, employees, departments
-- `services/` Axios instance and API calls (`mock.ts` is the fake backend)
-- `hooks/` TanStack Query hooks and `useDebounce`
-- `store/` Zustand stores (UI and filters)
-- `types/` TypeScript types
-- `routes/` route definitions
+### Frontend
 
-## State management
+Create `frontend/.env`:
 
-- Server state (employees, departments): TanStack Query
-- Client state (sidebar, theme, filters, selected employee): Zustand
+    VITE_API_URL=http://localhost:8000/api
+    VITE_USE_MOCK=false
+
+Then:
+
+    cd frontend
+    npm install
+    npm run dev
 
 ## API documentation
 
-| Method | Endpoint              | Description        |
-| ------ | --------------------- | ------------------ |
-| GET    | /api/employees        | List employees     |
-| GET    | /api/employees/{id}   | Get one employee   |
-| POST   | /api/employees        | Create employee    |
-| PUT    | /api/employees/{id}   | Update employee    |
-| DELETE | /api/employees/{id}   | Delete employee    |
-| GET    | /api/departments      | List departments   |
-| GET    | /api/departments/{id} | Get one department |
-| POST   | /api/departments      | Create department  |
-| PUT    | /api/departments/{id} | Update department  |
-| DELETE | /api/departments/{id} | Delete department  |
+Interactive docs: http://localhost:8000/docs
 
-Employee list query parameters:
-`page, limit, search, departmentId, status, sortBy (firstName | joiningDate), order (asc | desc)`
+- `GET, POST /api/employees`
+- `GET, PUT, DELETE /api/employees/{id}`
+- `GET, POST /api/departments`
+- `GET, PUT, DELETE /api/departments/{id}`
 
-The list returns `{ data: Employee[], total, page, limit }`.
-
-## Routes
-
-`/dashboard`, `/employees`, `/employees/create`, `/employees/:id`, `/employees/:id/edit`,
-`/departments`, `/departments/create`, `/departments/:id/edit`
-
-## Not done yet
-
-Login / protected routes and the advanced challenges (optimistic updates, token refresh, FormData upload).
+Employee list parameters: `page, limit, search, departmentId, status, sortBy, order`
